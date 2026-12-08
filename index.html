@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>System Alert Widget UI Upgrade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>SYSTEM ALERT WIDGET<br>UI UPGRADE</h1>
+      <p>HTML | CSS</p>
+    </header>
+
+    <section class="demo basic-demo">
+      <h2>BASIC SYSTEM ALERT WIDGET</h2>
+      <article class="basic-alert" aria-label="Basic system alert">
+        <header class="basic-alert-head">
+          <span class="tiny-alert-icon"><i class="fa-solid fa-triangle-exclamation"></i></span>
+          <strong>System Alert</strong>
+          <button class="dismiss-basic" type="button" aria-label="Dismiss alert"><i class="fa-solid fa-xmark"></i></button>
+        </header>
+        <div class="basic-alert-body">
+          <strong>Storage Almost Full</strong>
+          <p>Your storage is almost full. Please free up some space to continue using smoothly.</p>
+          <div class="storage-row"><div class="storage-track"><span></span></div><b>95%</b></div>
+          <div class="basic-actions"><button type="button" class="manage-basic">Manage Storage</button></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="demo premium-demo">
+      <h2>PREMIUM SYSTEM ALERT WIDGET</h2>
+      <article class="premium-alert" id="premium-alert" aria-label="Premium system alert">
+        <button class="dismiss-premium" id="dismiss-premium" type="button" aria-label="Dismiss alert"><i class="fa-solid fa-xmark"></i></button>
+        <div class="premium-alert-head">
+          <div class="large-alert-icon"><i class="fa-solid fa-circle-exclamation"></i></div>
+          <div class="alert-copy">
+            <strong>Storage is almost full</strong>
+            <p>You're running out of storage space. Take action now to avoid interruptions.</p>
+          </div>
+        </div>
+
+        <div class="storage-panel">
+          <div class="storage-title"><strong>Storage Usage</strong><b>95%</b></div>
+          <div class="premium-track"><span></span></div>
+          <div class="storage-meta"><span>9.5 GB of 10 GB used</span><span>500 MB left</span></div>
+        </div>
+
+        <button class="recommendation" id="recommendation-toggle" type="button" aria-expanded="false">
+          <span class="recommend-icon"><i class="fa-regular fa-lightbulb"></i></span>
+          <span><strong>Recommended Actions</strong><small>Free up space to keep things running smoothly</small></span>
+          <i class="fa-solid fa-chevron-down chevron"></i>
+        </button>
+        <div class="recommend-details" id="recommend-details" hidden>
+          <ul>
+            <li>Delete files you no longer need.</li>
+            <li>Move large files to external storage.</li>
+            <li>Review and clear your recycle bin.</li>
+          </ul>
+        </div>
+
+        <div class="premium-actions">
+          <button class="primary-action" id="manage-storage" type="button"><i class="fa-solid fa-hard-drive"></i> Manage Storage</button>
+          <button class="secondary-action" id="remind-later" type="button">Remind Me Later</button>
+        </div>
+        <p class="alert-feedback" id="alert-feedback" role="status" aria-live="polite"></p>
+      </article>
+    </section>
+
+    <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
